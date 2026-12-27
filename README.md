@@ -24,9 +24,12 @@ em código — principalmente em **C**.
 
 > Acompanhe todos os repositórios na minha [página de repositórios](https://github.com/Espantado?tab=repositories).
 
-## 📈 Estatísticas
+## 📈 Sobre mim
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Espantado&show_icons=true&theme=dark&hide_border=true&rank_icon=github)
+- 🎓 Engenharia de Computação — Universidade Federal do Ceará (UFC)
+- 💻 Foco em **C**, algoritmos e estruturas de dados
+- 📦 +15 repositórios públicos com projetos e exercícios
+- 📍 Fortaleza, Ceará — Brasil
 
 ## 📫 Contato
 
