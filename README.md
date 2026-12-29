@@ -1,6 +1,6 @@
 # Olá, eu sou o J. Cláudio 👋
 
-### 🎓 Estudante de Engenharia de Computação — UFC
+### 🎓 Estudante de Engenharia de Computação - UFC
 
 Estudante da Universidade Federal do Ceará, interessado em desenvolvimento de
 software, algoritmos e resolução de problemas. Gosto de transformar problemas
@@ -29,7 +29,7 @@ em código — principalmente em **C**.
 - 🎓 Engenharia de Computação — Universidade Federal do Ceará (UFC)
 - 💻 Foco em **C**, algoritmos e estruturas de dados
 - 📦 +15 repositórios públicos com projetos e exercícios
-- 📍 Fortaleza, Ceará — Brasil
+- 📍 Ceará — Brasil
 
 ## 📫 Contato
 
